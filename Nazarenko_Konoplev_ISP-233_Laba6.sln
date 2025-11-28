@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Nazarenko_Konoplev_ISP-233_Laba6", "Nazarenko_Konoplev_ISP-233_Laba6\Nazarenko_Konoplev_ISP-233_Laba6.csproj", "{4573B33A-51B9-4F6B-8DE9-C134476494AA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DZ", "DZ\DZ.csproj", "{3D807A82-74FE-437A-92FB-FEA789B93C88}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4573B33A-51B9-4F6B-8DE9-C134476494AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4573B33A-51B9-4F6B-8DE9-C134476494AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4573B33A-51B9-4F6B-8DE9-C134476494AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4573B33A-51B9-4F6B-8DE9-C134476494AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D807A82-74FE-437A-92FB-FEA789B93C88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D807A82-74FE-437A-92FB-FEA789B93C88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D807A82-74FE-437A-92FB-FEA789B93C88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D807A82-74FE-437A-92FB-FEA789B93C88}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EF16219A-2ED5-45B4-9E76-BD5A237284E1}
+	EndGlobalSection
+EndGlobal
